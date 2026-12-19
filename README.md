@@ -1,43 +1,67 @@
+Olá, eu sou Sérgio Siqueira 👋
 
-<h1 align="left">Bem-vindo ao meu Github <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="30px"></h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sergiodsiqueira&color=yellow" alt="Profile views" /> </p>
+Senior Software Developer | AI Engineering & Agents | Software Architecture | Web Development
 
-- 🔥 Desenvolvedor Sênior Delphi <br> 
-     `(Desktop & Mobile (FMX), Api REST, POO, Clean Arch, MVC, SOLID)`
+Desenvolvedor sênior na "TOTVS" (https://www.totvs.com.br/), atuando na linha Winthor, com experiência em sistemas ERP, integração de aplicações, bancos de dados e evolução de software legado.
 
-- 💻 Atualmente trabalhando na [TOTVS](http://totvs.com.br)
+Acredito que a experiência em sistemas complexos, combinada com inteligência artificial e tecnologias modernas, é uma oportunidade para construir soluções mais eficientes, escaláveis e relevantes para os negócios.
 
-- 📚 Atualmente me aprofundando no ecossistema Javascript <br>
-     `(Node.js, React, React Native e Next.js)`
+"LinkedIn" (https://www.linkedin.com/in/sergiodsiqueira/) • "Portfólio" (https://profile-sergiodsiqueira.vercel.app/) • "GitHub" (https://github.com/sergiodsiqueira)
 
-- 👨‍💻 Alguns projetos estão github/[sergiodsiqueira](https://github.com/sergiodsiqueira?tab=repositories)
+🚀 Foco atual
 
-- 💬 Posso te ajudar em **Delphi, Python, HTML, SQL**
+- AI Engineering: desenvolvimento orientado por IA, agentes especializados, LLMs, MCP e automação de fluxos de trabalho.
+- Software Architecture: APIs REST, arquitetura hexagonal, Clean Architecture, SOLID e modernização de sistemas legados.
+- Web Development: aplicações e experiências digitais com React, TypeScript, JavaScript e Vite.
+- Software Quality: testes automatizados, revisão de código, performance e boas práticas de engenharia.
+- Cloud & DevOps: Git, GitHub, Docker, Cloudflare e Vercel.
 
-- ♥️ Amo tecnologia e a minha família
-<br>
+🛠️ Tech Stack
 
-## 🛠 &nbsp;Tech Stack
+Área| Tecnologias e práticas
+AI Engineering| LLMs, AI Agents, MCP, GitHub Copilot, Codex
+Languages| Python, TypeScript, JavaScript, Delphi, SQL
+Front-end| React, Vite, HTML, CSS, Chart.js
+Back-end| REST APIs, Node.js, Delphi, Python
+Database| Oracle, PostgreSQL, SQLite, MySQL
+Cloud & DevOps| Docker, Git, GitHub, Cloudflare, Vercel
+Architecture| Clean Architecture, Hexagonal, MVC, SOLID
+Testing| DUnitX, Unit Testing, Code Review
 
-![Delphi](https://img.shields.io/badge/-Delphi-05122A?style=flat&logo=Delphi)&nbsp;
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=Python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![React Native](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql)&nbsp;
-![SQLite](https://img.shields.io/badge/-SQLite-05122A?style=flat&logo=sqlite)&nbsp;
-![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat&logo=mysql)&nbsp;
-![Oracle](https://img.shields.io/badge/-Oracle-05122A?style=flat&logo=oracle)&nbsp;
-<br><br><br>
+💻 Projetos e iniciativas
 
-## ⚙️ &nbsp;GitHub Analytics
-<p align="left">
-  <img width="500em" src="https://github-readme-stats.vercel.app/api?username=sergiodsiqueira&show&icons=true&layout=compact" alt="sergiodsiqueira stats"/>
-  <img width="395em" src="https://github-readme-stats.vercel.app/api/top-langs?username=sergiodsiqueira&layout=compact" alt="sergiodsiqueira most languages"/>
-</p>
+🤖 AI-First Software Engineering
+
+Exploração de agentes especializados, engenharia de contexto e automação para desenvolvimento, qualidade e manutenção de aplicações.
+
+🔗 Legacy Modernization
+
+Estudos e projetos de integração entre aplicações desktop, APIs e agentes de inteligência artificial, preservando regras de negócio existentes.
+
+🌐 Web Development
+
+Criação e publicação de experiências digitais para negócios reais:
+
+- "Fusion Segurança" (https://fusionseguranca.com.br/)
+- "Arcanjo Chaveiro" (https://arcanjochaveiro.com.br/)
+- "Guilherme Rosário" (https://guilhermerosario.com.br/)
+- "W Sistemas Inteligentes" (https://wsistemasinteligentes.com.br/)
+
+📂 Open Source & Repositories
+
+Repositório| Tecnologia
+"Delphi" (https://github.com/sergiodsiqueira/Delphi)| Object Pascal
+"Python" (https://github.com/sergiodsiqueira/Python)| Python
+"React" (https://github.com/sergiodsiqueira/React)| Web Development
+"React Native" (https://github.com/sergiodsiqueira/ReactNative)| Mobile Development
+"Flutter" (https://github.com/sergiodsiqueira/Flutter)| Cross-platform
+
+🤝 Let's Connect
+
+Tenho interesse em compartilhar conhecimento, colaborar em projetos e explorar novas possibilidades em engenharia de software, inteligência artificial e arquitetura de soluções.
+
+"LinkedIn" (https://www.linkedin.com/in/sergiodsiqueira/) • "Portfólio e currículo" (https://profile-sergiodsiqueira.vercel.app/)
+
+---
+
+Aprendizado contínuo, qualidade de código e tecnologia a serviço de problemas reais.
